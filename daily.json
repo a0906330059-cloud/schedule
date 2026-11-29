@@ -1,27 +1,27 @@
 {
- "date": "2026-11-28",
- "topic": "國際",
+ "date": "2026-11-29",
+ "topic": "綜合",
  "articles": [
   {
-   "title": "Spanish PM and rivals rally supporters in final pitch for votes",
-   "link": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss",
-   "summary": "Prime Minister Pedro Sánchez wants to defy the polls, and his main rivals accuse him of not telling the truth and of \"betrayal\".",
-   "source": "BBC World",
-   "topic": "國際"
+   "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
+   "link": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
+   "summary": "Latvia's FIU backed a 10% crypto tax declaration window even as it raised crypto firms' risk rating to medium-high.",
+   "source": "CoinDesk",
+   "topic": "區塊鏈"
   },
   {
-   "title": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
-   "link": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss",
-   "summary": "Ukraine's president voices frustration with US and says it is not pushing Russia hard enough in peace talks to end the war.",
-   "source": "BBC World",
-   "topic": "國際"
+   "title": "AI Usage Is Soaring But Spending Has Stalled. Here's What It Means",
+   "link": "https://decrypt.co/384204/ai-usage-soaring-spending-stalled-openrouter",
+   "summary": "Paid AI token usage on OpenRouter has soared this year as prices plunged, but spending has barely grown since October, challenging a key assumption behind the AI infrastructure investment boom.",
+   "source": "Decrypt",
+   "topic": "區塊鏈"
   },
   {
-   "title": "Weary of war but with no sign of backing down, Kyiv faces another punishing winter",
-   "link": "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o?at_medium=RSS&at_campaign=rss",
-   "summary": "Ukraine settles in for another devastating winter as the questions persists: how will it all end?",
-   "source": "BBC World",
-   "topic": "國際"
+   "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
+   "link": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/",
+   "summary": "Kindles are getting costlier faster than they're getting better.",
+   "source": "Ars Technica",
+   "topic": "科技"
   }
  ]
 }
