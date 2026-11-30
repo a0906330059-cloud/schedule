@@ -1,27 +1,27 @@
 {
- "date": "2026-11-29",
- "topic": "綜合",
+ "date": "2026-11-30",
+ "topic": "區塊鏈",
  "articles": [
   {
-   "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
-   "link": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
-   "summary": "Latvia's FIU backed a 10% crypto tax declaration window even as it raised crypto firms' risk rating to medium-high.",
+   "title": "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
+   "link": "https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says",
+   "summary": "Deputy head Paulis Iļjenkovs said the A7 network hasn't slowed since its U.S. designation and flagged EU task force strain.",
    "source": "CoinDesk",
    "topic": "區塊鏈"
   },
   {
-   "title": "AI Usage Is Soaring But Spending Has Stalled. Here's What It Means",
-   "link": "https://decrypt.co/384204/ai-usage-soaring-spending-stalled-openrouter",
-   "summary": "Paid AI token usage on OpenRouter has soared this year as prices plunged, but spending has barely grown since October, challenging a key assumption behind the AI infrastructure investment boom.",
-   "source": "Decrypt",
+   "title": "Prediction market court moves will take some time: State of Crypto",
+   "link": "https://www.coindesk.com/policy/2026/11/29/prediction-market-court-moves-will-take-some-time-state-of-crypto",
+   "summary": "Two states sought to bar Kalshi from their borders, and one succeeded last week.",
+   "source": "CoinDesk",
    "topic": "區塊鏈"
   },
   {
-   "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
-   "link": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/",
-   "summary": "Kindles are getting costlier faster than they're getting better.",
-   "source": "Ars Technica",
-   "topic": "科技"
+   "title": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
+   "link": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
+   "summary": "The 21-member group includes researchers from Stanford, MIT and Johns Hopkins. Coinbase says it has found no evidence of an immediate threat to crypto security.",
+   "source": "CoinDesk",
+   "topic": "區塊鏈"
   }
  ]
 }
