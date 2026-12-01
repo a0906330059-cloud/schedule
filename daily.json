@@ -1,27 +1,27 @@
 {
- "date": "2026-11-30",
- "topic": "區塊鏈",
+ "date": "2026-12-01",
+ "topic": "科技",
  "articles": [
   {
-   "title": "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
-   "link": "https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says",
-   "summary": "Deputy head Paulis Iļjenkovs said the A7 network hasn't slowed since its U.S. designation and flagged EU task force strain.",
-   "source": "CoinDesk",
-   "topic": "區塊鏈"
+   "title": "VMware migration reduces Romanoff Renovations IT costs by 40 percent",
+   "link": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
+   "summary": "\"We made our accounting folks extremely ecstatic.\"",
+   "source": "Ars Technica",
+   "topic": "科技"
   },
   {
-   "title": "Prediction market court moves will take some time: State of Crypto",
-   "link": "https://www.coindesk.com/policy/2026/11/29/prediction-market-court-moves-will-take-some-time-state-of-crypto",
-   "summary": "Two states sought to bar Kalshi from their borders, and one succeeded last week.",
-   "source": "CoinDesk",
-   "topic": "區塊鏈"
+   "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+   "link": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+   "summary": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
+   "source": "Ars Technica",
+   "topic": "科技"
   },
   {
-   "title": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
-   "link": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
-   "summary": "The 21-member group includes researchers from Stanford, MIT and Johns Hopkins. Coinbase says it has found no evidence of an immediate threat to crypto security.",
-   "source": "CoinDesk",
-   "topic": "區塊鏈"
+   "title": "China’s new export rules may block US access to robotics hardware",
+   "link": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+   "summary": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
+   "source": "Ars Technica",
+   "topic": "科技"
   }
  ]
 }
