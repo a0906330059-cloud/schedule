@@ -1,27 +1,27 @@
 {
- "date": "2026-12-01",
- "topic": "科技",
+ "date": "2026-12-03",
+ "topic": "區塊鏈",
  "articles": [
   {
-   "title": "VMware migration reduces Romanoff Renovations IT costs by 40 percent",
-   "link": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
-   "summary": "\"We made our accounting folks extremely ecstatic.\"",
-   "source": "Ars Technica",
-   "topic": "科技"
+   "title": "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open",
+   "link": "https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open",
+   "summary": "While Binance says it has replaced the stolen assets and restored withdrawals, its SAFU emergency fund remains below the $1 billion target.",
+   "source": "CoinDesk",
+   "topic": "區塊鏈"
   },
   {
-   "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
-   "link": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
-   "summary": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
-   "source": "Ars Technica",
-   "topic": "科技"
+   "title": "Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%",
+   "link": "https://www.coindesk.com/coindesk-indices/2026/12/02/crypto-long-and-short-stablecoin-supply-is-flat-but-payments-are-up-45",
+   "summary": "Stablecoin supply barely moved in the first nine months of 2026, while onchain payments rose 45% to $482 billion. Raj Kamal of TransFi explains why that flow is so much harder to measure than supply, and sets out three q…",
+   "source": "CoinDesk",
+   "topic": "區塊鏈"
   },
   {
-   "title": "China’s new export rules may block US access to robotics hardware",
-   "link": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
-   "summary": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
-   "source": "Ars Technica",
-   "topic": "科技"
+   "title": "Dollar stablecoins lead in EU as 2/3 of MiCA-licensed stablecoins are inactive: EBA",
+   "link": "https://www.coindesk.com/policy/2026/12/02/dollar-stablecoins-lead-in-eu-as-2-3-of-mica-licensed-stablecoins-are-inactive-eba",
+   "summary": "Circle's USDC dominates Europe's regulated stablecoin market, with over 95% of total capitalization, while all euro tokens combined hold roughly 1%.",
+   "source": "CoinDesk",
+   "topic": "區塊鏈"
   }
  ]
 }
