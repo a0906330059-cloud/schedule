@@ -1,27 +1,27 @@
 {
- "date": "2026-12-03",
- "topic": "區塊鏈",
+ "date": "2026-12-04",
+ "topic": "科技",
  "articles": [
   {
-   "title": "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open",
-   "link": "https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open",
-   "summary": "While Binance says it has replaced the stolen assets and restored withdrawals, its SAFU emergency fund remains below the $1 billion target.",
-   "source": "CoinDesk",
-   "topic": "區塊鏈"
+   "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+   "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+   "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
+   "source": "Ars Technica",
+   "topic": "科技"
   },
   {
-   "title": "Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%",
-   "link": "https://www.coindesk.com/coindesk-indices/2026/12/02/crypto-long-and-short-stablecoin-supply-is-flat-but-payments-are-up-45",
-   "summary": "Stablecoin supply barely moved in the first nine months of 2026, while onchain payments rose 45% to $482 billion. Raj Kamal of TransFi explains why that flow is so much harder to measure than supply, and sets out three q…",
-   "source": "CoinDesk",
-   "topic": "區塊鏈"
+   "title": "Two intact royal tombs discovered in Guatemalan jungle",
+   "link": "https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/",
+   "summary": "The find could help resolve a longstanding debate about a crucial period in Maya history.",
+   "source": "Ars Technica",
+   "topic": "科技"
   },
   {
-   "title": "Dollar stablecoins lead in EU as 2/3 of MiCA-licensed stablecoins are inactive: EBA",
-   "link": "https://www.coindesk.com/policy/2026/12/02/dollar-stablecoins-lead-in-eu-as-2-3-of-mica-licensed-stablecoins-are-inactive-eba",
-   "summary": "Circle's USDC dominates Europe's regulated stablecoin market, with over 95% of total capitalization, while all euro tokens combined hold roughly 1%.",
-   "source": "CoinDesk",
-   "topic": "區塊鏈"
+   "title": "The Apollo 11 memorabilia hiding in Rocky for 50 years",
+   "link": "https://arstechnica.com/space/2026/12/the-apollo-11-memorabilia-hiding-in-rocky-for-50-years/",
+   "summary": "Happy Rocky Day!",
+   "source": "Ars Technica",
+   "topic": "科技"
   }
  ]
 }
