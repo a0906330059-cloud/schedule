@@ -3,23 +3,23 @@
  "topic": "科技",
  "articles": [
   {
+   "title": "The NSA's six steps to prepare for post-quantum cryptography",
+   "link": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
+   "summary": "Preparing for quantum-safe encryption means securing today's systems.",
+   "source": "Ars Technica",
+   "topic": "科技"
+  },
+  {
+   "title": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy",
+   "link": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/",
+   "summary": "Researcher still don't know why tick bites sometimes spark deadly allergic reactions.",
+   "source": "Ars Technica",
+   "topic": "科技"
+  },
+  {
    "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
    "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
    "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
-   "source": "Ars Technica",
-   "topic": "科技"
-  },
-  {
-   "title": "Two intact royal tombs discovered in Guatemalan jungle",
-   "link": "https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/",
-   "summary": "The find could help resolve a longstanding debate about a crucial period in Maya history.",
-   "source": "Ars Technica",
-   "topic": "科技"
-  },
-  {
-   "title": "The Apollo 11 memorabilia hiding in Rocky for 50 years",
-   "link": "https://arstechnica.com/space/2026/12/the-apollo-11-memorabilia-hiding-in-rocky-for-50-years/",
-   "summary": "Happy Rocky Day!",
    "source": "Ars Technica",
    "topic": "科技"
   }
