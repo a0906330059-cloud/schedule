@@ -1,27 +1,27 @@
 {
- "date": "2026-12-04",
- "topic": "科技",
+ "date": "2026-12-05",
+ "topic": "國際",
  "articles": [
   {
-   "title": "The NSA's six steps to prepare for post-quantum cryptography",
-   "link": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
-   "summary": "Preparing for quantum-safe encryption means securing today's systems.",
-   "source": "Ars Technica",
-   "topic": "科技"
+   "title": "Five killed in explosion at Russian nuclear centre, officials say",
+   "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+   "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
+   "source": "BBC World",
+   "topic": "國際"
   },
   {
-   "title": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy",
-   "link": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/",
-   "summary": "Researcher still don't know why tick bites sometimes spark deadly allergic reactions.",
-   "source": "Ars Technica",
-   "topic": "科技"
+   "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+   "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+   "source": "BBC World",
+   "topic": "國際"
   },
   {
-   "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
-   "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
-   "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
-   "source": "Ars Technica",
-   "topic": "科技"
+   "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+   "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+   "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+   "source": "BBC World",
+   "topic": "國際"
   }
  ]
 }
