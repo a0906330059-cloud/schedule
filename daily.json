@@ -1,27 +1,27 @@
 {
- "date": "2026-12-05",
- "topic": "國際",
+ "date": "2026-12-06",
+ "topic": "綜合",
  "articles": [
   {
-   "title": "Five killed in explosion at Russian nuclear centre, officials say",
-   "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-   "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
-   "source": "BBC World",
-   "topic": "國際"
+   "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
+   "link": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
+   "summary": "Ripple is speeding up its plan to protect the XRP Ledger from future quantum computers, making it a top priority for 2027.",
+   "source": "Decrypt",
+   "topic": "區塊鏈"
   },
   {
-   "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-   "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-   "source": "BBC World",
-   "topic": "國際"
+   "title": "US official: China tested a new kind of space weapon nobody else has",
+   "link": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+   "summary": "\"China appears to have done something the United States has not done.\"",
+   "source": "Ars Technica",
+   "topic": "科技"
   },
   {
-   "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-   "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-   "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
-   "source": "BBC World",
-   "topic": "國際"
+   "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+   "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have…",
+   "source": "The Verge",
+   "topic": "科技"
   }
  ]
 }
