@@ -1,27 +1,27 @@
 {
- "date": "2026-12-08",
- "topic": "科技",
+ "date": "2026-12-09",
+ "topic": "國際",
  "articles": [
   {
-   "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
-   "link": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/",
-   "summary": "\"I think you'll just be left in a state of wonder at what is out there.\"",
-   "source": "Ars Technica",
-   "topic": "科技"
+   "title": "World on borrowed time with AI safety, Microsoft warns",
+   "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+   "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+   "source": "BBC World",
+   "topic": "國際"
   },
   {
-   "title": "Recovered files expose years of bar exam tampering in Arkansas",
-   "link": "https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/",
-   "summary": "Alleged tampering went on for 5 years.",
-   "source": "Ars Technica",
-   "topic": "科技"
+   "title": "Far right takes power in German state for first time since World War Two",
+   "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+   "summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
+   "source": "BBC World",
+   "topic": "國際"
   },
   {
-   "title": "New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head",
-   "link": "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/",
-   "summary": "People on retatrutide lost up to 29% of weight, while those on tirzepatide lost up 23.5%.",
-   "source": "Ars Technica",
-   "topic": "科技"
+   "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+   "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+   "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+   "source": "BBC World",
+   "topic": "國際"
   }
  ]
 }
