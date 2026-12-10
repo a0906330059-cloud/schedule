@@ -1,27 +1,27 @@
 {
- "date": "2026-12-09",
- "topic": "國際",
+ "date": "2026-12-10",
+ "topic": "區塊鏈",
  "articles": [
   {
-   "title": "World on borrowed time with AI safety, Microsoft warns",
-   "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-   "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
-   "source": "BBC World",
-   "topic": "國際"
+   "title": "Nvidia Cuts Jensen Huang's Pay to $1, Warns of Possible 'Material' Fines Over Taiwan Deliveries",
+   "link": "https://decrypt.co/384927/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-fines-over-taiwan-deliveries",
+   "summary": "Nvidia's delayed quarterly filing reveals a grand jury subpoena over Megaspeed and a review of chip deliveries to a Taiwanese customer.",
+   "source": "Decrypt",
+   "topic": "區塊鏈"
   },
   {
-   "title": "Far right takes power in German state for first time since World War Two",
-   "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-   "summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
-   "source": "BBC World",
-   "topic": "國際"
+   "title": "AI Productivity Gains Won’t Prevent More Rate Hikes, Fed Chair Says",
+   "link": "https://decrypt.co/384925/ai-productivity-gains-rate-hikes-fed",
+   "summary": "Federal Reserve Chair Kevin Warsh is bullish on artificial intelligence's long-term economic potential, but warned that its productivity gains may have little bearing on monetary policy in the coming quarters.",
+   "source": "Decrypt",
+   "topic": "區塊鏈"
   },
   {
-   "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-   "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
-   "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
-   "source": "BBC World",
-   "topic": "國際"
+   "title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
+   "link": "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade",
+   "summary": "The Ethereum Foundation wants to accelerate its Hegotá upgrade to the first quarter of 2027, giving users quantum-resistant wallet technology while developers work to secure the network’s underlying consensus mechanism.",
+   "source": "Decrypt",
+   "topic": "區塊鏈"
   }
  ]
 }
