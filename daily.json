@@ -1,27 +1,27 @@
 {
- "date": "2026-12-10",
- "topic": "區塊鏈",
+ "date": "2026-12-11",
+ "topic": "科技",
  "articles": [
   {
-   "title": "Nvidia Cuts Jensen Huang's Pay to $1, Warns of Possible 'Material' Fines Over Taiwan Deliveries",
-   "link": "https://decrypt.co/384927/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-fines-over-taiwan-deliveries",
-   "summary": "Nvidia's delayed quarterly filing reveals a grand jury subpoena over Megaspeed and a review of chip deliveries to a Taiwanese customer.",
-   "source": "Decrypt",
-   "topic": "區塊鏈"
+   "title": "The passport data of world leaders was exposed by flaws in border systems",
+   "link": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/",
+   "summary": "Sensitive data of millions of travelers exposed, including gov. officials, top execs, celebrities.",
+   "source": "Ars Technica",
+   "topic": "科技"
   },
   {
-   "title": "AI Productivity Gains Won’t Prevent More Rate Hikes, Fed Chair Says",
-   "link": "https://decrypt.co/384925/ai-productivity-gains-rate-hikes-fed",
-   "summary": "Federal Reserve Chair Kevin Warsh is bullish on artificial intelligence's long-term economic potential, but warned that its productivity gains may have little bearing on monetary policy in the coming quarters.",
-   "source": "Decrypt",
-   "topic": "區塊鏈"
+   "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
+   "link": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
+   "summary": "Jay Bhattacharya says another investigation will be conducted outside NIH.",
+   "source": "Ars Technica",
+   "topic": "科技"
   },
   {
-   "title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
-   "link": "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade",
-   "summary": "The Ethereum Foundation wants to accelerate its Hegotá upgrade to the first quarter of 2027, giving users quantum-resistant wallet technology while developers work to secure the network’s underlying consensus mechanism.",
-   "source": "Decrypt",
-   "topic": "區塊鏈"
+   "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+   "link": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+   "summary": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
+   "source": "Ars Technica",
+   "topic": "科技"
   }
  ]
 }
