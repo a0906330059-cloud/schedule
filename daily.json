@@ -1,27 +1,27 @@
 {
- "date": "2026-12-11",
- "topic": "科技",
+ "date": "2026-12-12",
+ "topic": "國際",
  "articles": [
   {
-   "title": "The passport data of world leaders was exposed by flaws in border systems",
-   "link": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/",
-   "summary": "Sensitive data of millions of travelers exposed, including gov. officials, top execs, celebrities.",
-   "source": "Ars Technica",
-   "topic": "科技"
+   "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+   "link": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+   "summary": "A number of people are dead and hundreds injured, local officials say.",
+   "source": "BBC World",
+   "topic": "國際"
   },
   {
-   "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
-   "link": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
-   "summary": "Jay Bhattacharya says another investigation will be conducted outside NIH.",
-   "source": "Ars Technica",
-   "topic": "科技"
+   "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+   "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+   "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
+   "source": "BBC World",
+   "topic": "國際"
   },
   {
-   "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
-   "link": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
-   "summary": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
-   "source": "Ars Technica",
-   "topic": "科技"
+   "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+   "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+   "summary": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
+   "source": "BBC World",
+   "topic": "國際"
   }
  ]
 }
