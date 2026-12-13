@@ -1,27 +1,27 @@
 {
- "date": "2026-12-12",
- "topic": "國際",
+ "date": "2026-12-13",
+ "topic": "綜合",
  "articles": [
   {
-   "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-   "link": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
-   "summary": "A number of people are dead and hundreds injured, local officials say.",
-   "source": "BBC World",
-   "topic": "國際"
+   "title": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
+   "link": "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
+   "summary": "AI models are finding bugs in crypto code and cryptography, a boon for auditors that could also help attackers find weaknesses first.",
+   "source": "Decrypt",
+   "topic": "區塊鏈"
   },
   {
-   "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-   "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-   "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
-   "source": "BBC World",
-   "topic": "國際"
+   "title": "For sale: Custom space program, ready to launch",
+   "link": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
+   "summary": "Countries no longer need a national space program. What does that mean for geopolitics?",
+   "source": "Ars Technica",
+   "topic": "科技"
   },
   {
-   "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-   "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
-   "summary": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
-   "source": "BBC World",
-   "topic": "國際"
+   "title": "Researchers derailed AI cyberattacks with video games",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+   "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessm…",
+   "source": "The Verge",
+   "topic": "科技"
   }
  ]
 }
