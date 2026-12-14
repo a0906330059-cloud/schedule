@@ -1,7 +1,14 @@
 {
- "date": "2026-12-13",
- "topic": "綜合",
+ "date": "2026-12-14",
+ "topic": "區塊鏈",
  "articles": [
+  {
+   "title": "What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
+   "link": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
+   "summary": "Hash-based signatures rely only on hash functions to resist quantum attacks. Zcash, Ethereum and Bitcoin developers all want to use them.",
+   "source": "Decrypt",
+   "topic": "區塊鏈"
+  },
   {
    "title": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
    "link": "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
@@ -10,18 +17,11 @@
    "topic": "區塊鏈"
   },
   {
-   "title": "For sale: Custom space program, ready to launch",
-   "link": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
-   "summary": "Countries no longer need a national space program. What does that mean for geopolitics?",
-   "source": "Ars Technica",
-   "topic": "科技"
-  },
-  {
-   "title": "Researchers derailed AI cyberattacks with video games",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-   "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessm…",
-   "source": "The Verge",
-   "topic": "科技"
+   "title": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
+   "link": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto",
+   "summary": "Bitcoin fell further Friday as the dollar neared resistance, with CoinShares saying quantum fears may have deepened the crypto selloff.",
+   "source": "Decrypt",
+   "topic": "區塊鏈"
   }
  ]
 }
