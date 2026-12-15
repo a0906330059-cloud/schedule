@@ -1,27 +1,27 @@
 {
- "date": "2026-12-14",
- "topic": "區塊鏈",
+ "date": "2026-12-16",
+ "topic": "國際",
  "articles": [
   {
-   "title": "What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
-   "link": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
-   "summary": "Hash-based signatures rely only on hash functions to resist quantum attacks. Zcash, Ethereum and Bitcoin developers all want to use them.",
-   "source": "Decrypt",
-   "topic": "區塊鏈"
+   "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+   "link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+   "summary": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
+   "source": "BBC World",
+   "topic": "國際"
   },
   {
-   "title": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
-   "link": "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
-   "summary": "AI models are finding bugs in crypto code and cryptography, a boon for auditors that could also help attackers find weaknesses first.",
-   "source": "Decrypt",
-   "topic": "區塊鏈"
+   "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
+   "link": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
+   "summary": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year.",
+   "source": "BBC World",
+   "topic": "國際"
   },
   {
-   "title": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
-   "link": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto",
-   "summary": "Bitcoin fell further Friday as the dollar neared resistance, with CoinShares saying quantum fears may have deepened the crypto selloff.",
-   "source": "Decrypt",
-   "topic": "區塊鏈"
+   "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+   "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+   "source": "BBC World",
+   "topic": "國際"
   }
  ]
 }
