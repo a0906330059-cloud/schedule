@@ -1,27 +1,27 @@
 {
- "date": "2026-12-17",
- "topic": "區塊鏈",
+ "date": "2026-12-18",
+ "topic": "科技",
  "articles": [
   {
-   "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
-   "link": "https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy",
-   "summary": "Early experiments suggest OpenAI's newest model can infer information hidden from cameras, raising privacy concerns even as blind tests expose the limitations of its much hyped ability to read lips.",
-   "source": "Decrypt",
-   "topic": "區塊鏈"
+   "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+   "link": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+   "summary": "OpenAI canceled plans to unveil the gadget this year.",
+   "source": "Ars Technica",
+   "topic": "科技"
   },
   {
-   "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
-   "link": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
-   "summary": "A Tsinghua researcher says GPT-6.3 Astra found a new way to attack the mathematics behind Bitcoin's signatures without quantum computers. The method is still slower than existing attacks on Bitcoin.",
-   "source": "Decrypt",
-   "topic": "區塊鏈"
+   "title": "Celebrate the holidays with this nanoscale Christmas tree",
+   "link": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
+   "summary": "The microstructure consists of 39 carbon atoms arranged in a Christmas tree shape.",
+   "source": "Ars Technica",
+   "topic": "科技"
   },
   {
-   "title": "Anthropic Refuses to Share Full AI Safety Report With UK Lawmakers, Even in Confidence",
-   "link": "https://decrypt.co/385254/anthropic-refuses-share-full-ai-safety-report-uk-lawmakers",
-   "summary": "The Claude developer offered a private briefing instead, citing commercial and safety risks, as lawmakers seek evidence of how quickly artificial intelligence is accelerating the development of its own successors.",
-   "source": "Decrypt",
-   "topic": "區塊鏈"
+   "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
+   "link": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
+   "summary": "Memory production for Apple's in-house modems is expected to begin in 2028.",
+   "source": "Ars Technica",
+   "topic": "科技"
   }
  ]
 }
