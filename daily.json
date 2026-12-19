@@ -1,27 +1,27 @@
 {
- "date": "2026-12-18",
- "topic": "科技",
+ "date": "2026-12-19",
+ "topic": "國際",
  "articles": [
   {
-   "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
-   "link": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
-   "summary": "OpenAI canceled plans to unveil the gadget this year.",
-   "source": "Ars Technica",
-   "topic": "科技"
+   "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+   "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+   "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+   "source": "BBC World",
+   "topic": "國際"
   },
   {
-   "title": "Celebrate the holidays with this nanoscale Christmas tree",
-   "link": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
-   "summary": "The microstructure consists of 39 carbon atoms arranged in a Christmas tree shape.",
-   "source": "Ars Technica",
-   "topic": "科技"
+   "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+   "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+   "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+   "source": "BBC World",
+   "topic": "國際"
   },
   {
-   "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
-   "link": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
-   "summary": "Memory production for Apple's in-house modems is expected to begin in 2028.",
-   "source": "Ars Technica",
-   "topic": "科技"
+   "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+   "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+   "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+   "source": "BBC World",
+   "topic": "國際"
   }
  ]
 }
