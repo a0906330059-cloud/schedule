@@ -1,27 +1,27 @@
 {
- "date": "2026-12-22",
- "topic": "科技",
+ "date": "2026-12-23",
+ "topic": "國際",
  "articles": [
   {
-   "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
-   "link": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
-   "summary": "A clever workaround strips AI summaries while preserving useful search tools.",
-   "source": "Ars Technica",
-   "topic": "科技"
+   "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+   "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+   "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+   "source": "BBC World",
+   "topic": "國際"
   },
   {
-   "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
-   "link": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
-   "summary": "Developers are turning free data export into shareable cards.",
-   "source": "Ars Technica",
-   "topic": "科技"
+   "title": "SpaceX makes historic double catch of Starship rocket",
+   "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+   "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+   "source": "BBC World",
+   "topic": "國際"
   },
   {
-   "title": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
-   "link": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/",
-   "summary": "There are some nice set pieces and poignant moments, but the parts never add up to a compelling whole.",
-   "source": "Ars Technica",
-   "topic": "科技"
+   "title": "What we know about Ukraine's new ballistic missile",
+   "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+   "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+   "source": "BBC World",
+   "topic": "國際"
   }
  ]
 }
