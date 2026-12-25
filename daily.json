@@ -1,27 +1,27 @@
 {
- "date": "2026-12-24",
- "topic": "區塊鏈",
+ "date": "2026-12-25",
+ "topic": "科技",
  "articles": [
   {
-   "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
-   "link": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
-   "summary": "Ethereum's developers spent 2026 planning to rebuild almost the entire protocol, as quantum computing and AI jumped up the threat list.",
-   "source": "Decrypt",
-   "topic": "區塊鏈"
+   "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+   "link": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+   "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
+   "source": "Ars Technica",
+   "topic": "科技"
   },
   {
-   "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
-   "link": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
-   "summary": "Bitcoin tumbled over the course of the year after war, rising rates, and AI-driven cryptography fears rattled investors.",
-   "source": "Decrypt",
-   "topic": "區塊鏈"
+   "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+   "link": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+   "summary": "Watching Earth from spacecraft to understand what living planets look like.",
+   "source": "Ars Technica",
+   "topic": "科技"
   },
   {
-   "title": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
-   "link": "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works",
-   "summary": "A tokenized stock's swap quote can differ from the share price on screen. Here's why—and how it works, from issuer to solver to wallet.",
-   "source": "Decrypt",
-   "topic": "區塊鏈"
+   "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+   "link": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+   "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
+   "source": "Ars Technica",
+   "topic": "科技"
   }
  ]
 }
